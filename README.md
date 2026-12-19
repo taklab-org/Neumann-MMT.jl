@@ -14,7 +14,7 @@ For each problem, the code takes an approximate solution `U_0`, stored in `data/
 ## Requirements
 
 - [Julia](https://julialang.org) 1.13. The packages and their versions are fixed by `Manifest.toml`.
-- Python 3 with NumPy, SciPy and Matplotlib, only for the figures.
+- [CairoMakie.jl](https://docs.makie.org), only for the figures. It is installed in the separate environment `scripts/figures`.
 
 Install the packages with
 
@@ -49,7 +49,14 @@ The tests of the proof code are run by
 julia --project=. test/runtests.jl
 ```
 
-and Figures 1 and 2 are drawn by `python3 scripts/make_figures.py`.
+and Figures 1 and 2 are drawn by
+
+```sh
+julia --project=scripts/figures -e 'using Pkg; Pkg.instantiate()'
+julia --project=scripts/figures scripts/figures/make_figures.jl
+```
+
+The PDF files are written to `figures/`.
 
 ### Recomputing the approximate solutions
 
