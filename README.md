@@ -107,7 +107,7 @@ The stored results were obtained with Julia 1.13.4, IntervalArithmetic.jl 1.0.15
 | Code | Paper |
 |---|---|
 | `m0_K` (denoted by `K`) | Neumann pseudoinverse `Δ_0^†` |
-| `m0_B` (denoted by `B`) | `𝓑 = P + R² Δ_0^†` |
+| `m0_B` (denoted by `B`) | `G_0 = P + R² Δ_0^†` |
 | `nonzero_linear_matrix` | `G_m = Δ_0^{-1} (R^-)^m` |
 | `Z0`, `Z1_cross` | `Z_FF`, `Z_FT` |
 | `Z2`, `Z3` for `m = 0` | the two terms of `Z₂ = 6‖U_0‖₁ C_N + 3 C_N r₀`, that is, `Z₂ = Z2 + Z3 r₀` |
