@@ -117,3 +117,7 @@ The function `cap_radii` checks `Z3 r³ + Z2 r² - (1 - Z1) r + Y0 < 0` and `Z1 
 ### Certificates
 
 Each file `results/m_*.toml` contains the coefficients of `U_0` and the matrix `A^N` as decimal numbers and as Float64 bit patterns, the lower and upper endpoints of all bounds, the radius found by the program, the package versions, and the SHA-256 hashes of the source files. This radius is slightly different from `r₀` in the table, which is the rounded value used in the paper.
+
+## License
+
+This code is released under the [MIT License](LICENSE).
