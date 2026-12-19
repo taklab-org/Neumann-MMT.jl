@@ -94,7 +94,7 @@ The stored results were obtained with Julia 1.13.4, IntervalArithmetic.jl 1.0.15
 |---|---|
 | `src/verify_nonzero.jl` | Proofs for `m ≥ 1` and the bounds in Proposition 3.5 |
 | `src/newton_toy_problem.jl` | Neumann inverse, multiplication by `z̄^m`, residual and derivative for `m ≥ 1` |
-| `src/m0_cap.jl` | Proof for the radial problem and the bounds in Proposition 4.2 |
+| `src/m0_cap.jl` | Proof for the radial problem and the bounds in Proposition 4.3 |
 | `src/cap_common.jl` | MMT matrices, norms, radii polynomial, certificates |
 | `src/disk_polynomial.jl`, `src/Jacobi.jl` | Zernike and Jacobi polynomials, verified eigenpairs |
 | `src/nonzero_newton.jl`, `src/nonzero_seed.jl` | Newton's method and the initial guess for `m ≥ 1` (not part of the proofs) |
