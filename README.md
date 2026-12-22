@@ -110,6 +110,7 @@ The stored results were obtained with Julia 1.13.4, IntervalArithmetic.jl 1.0.15
 | `m0_B` (denoted by `B`) | `G_0 = P + R² Δ_0^†` |
 | `nonzero_linear_matrix` | `G_m = Δ_0^{-1} (R^-)^m` |
 | `Z0`, `Z1_cross` | `Z_FF`, `Z_FT` |
+| `interval_disk_iMMT_mat`, `interval_disk_MMT_mat` | `r_j^m M̂` and `r_j^{-dm} B̂`, where `M̂` and `B̂` are the MMT matrices in Section 2.3 and `r_j = sqrt((1 + x_j)/2)`. The radial factors cancel in each product, so the computed coefficients are the same. |
 | `Z2`, `Z3` for `m = 0` | the two terms of `Z₂ = 6‖U_0‖₁ C_N + 3 C_N r₀`, that is, `Z₂ = Z2 + Z3 r₀` |
 
 The function `cap_radii` checks `Z3 r³ + Z2 r² - (1 - Z1) r + Y0 < 0` and `Z1 + Z2 r + Z3 r² < 1`. With `Z₂ = Z2 + Z3 r₀`, the second inequality is `p′(r₀) < 0`, and the first one implies `p(r₀) < 0`. The script `scripts/check_tables.jl` checks the conditions in the form stated in the paper.
